@@ -16,7 +16,7 @@
 ## 기술 스택
 | 영역 | 기술 |
 |------|------|
-| Frontend | HTML, CSS, JavaScript |
+| Frontend | React 19, Vite, Tailwind CSS, React Router |
 | Backend | Python, FastAPI |
 | Database | MySQL |
 | Vector DB | ChromaDB |
